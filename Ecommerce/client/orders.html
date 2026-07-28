@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders — ShopSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <div class="container page-title-bar">
+    <h1>My Orders</h1>
+    <p>Track and review your past purchases.</p>
+  </div>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="dashboard-layout">
+        <aside class="card dashboard-sidebar">
+          <a href="dashboard.html" class="dashboard-nav-link">👤 Profile</a>
+          <a href="orders.html" class="dashboard-nav-link active">📦 My Orders</a>
+          <a href="cart.html" class="dashboard-nav-link">🛒 My Cart</a>
+          <button class="dashboard-nav-link" id="sidebar-logout-btn" style="background:transparent; text-align:left; width:100%;">🚪 Logout</button>
+        </aside>
+
+        <div id="orders-container">
+          <div class="loading-spinner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/orders.js"></script>
+  <script>
+    document.getElementById('sidebar-logout-btn').addEventListener('click', () => {
+      Auth.clearSession();
+      showToast('You have been logged out', 'success');
+      setTimeout(() => (window.location.href = 'index.html'), 600);
+    });
+  </script>
+</body>
+</html>

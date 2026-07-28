@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSphere — Shop Smart, Live Better</title>
+  <meta name="description" content="ShopSphere is a premium online store — electronics, fashion, home, books, beauty and more." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-eyebrow">✨ New Season Arrivals</span>
+        <h1>Everything you need, <em>delivered</em> to your door.</h1>
+        <p>
+          Discover handpicked electronics, fashion, home essentials, books and beauty
+          products — all in one place, at prices that make sense.
+        </p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-accent">Shop Now</a>
+          <a href="#categories" class="btn btn-outline" style="color:#fff; border-color: rgba(255,255,255,0.4);">Browse Categories</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>16+</strong><span>Curated Products</span></div>
+          <div><strong>6</strong><span>Categories</span></div>
+          <div><strong>24/7</strong><span>Customer Support</span></div>
+        </div>
+      </div>
+
+      <div class="hero-glass">
+        <div class="hero-glass-grid">
+          <div class="hero-glass-item">
+            <div class="emoji">📱</div>
+            <h4>Electronics</h4>
+            <p>Latest gadgets</p>
+          </div>
+          <div class="hero-glass-item">
+            <div class="emoji">👗</div>
+            <h4>Fashion</h4>
+            <p>Trending styles</p>
+          </div>
+          <div class="hero-glass-item">
+            <div class="emoji">🏠</div>
+            <h4>Home & Living</h4>
+            <p>Cozy essentials</p>
+          </div>
+          <div class="hero-glass-item">
+            <div class="emoji">📚</div>
+            <h4>Books</h4>
+            <p>Bestsellers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Categories + Products ===================== -->
+  <section class="section" id="shop">
+    <div class="container">
+      <div id="categories">
+        <div class="category-bar" id="category-bar">
+          <!-- category chips injected by home.js -->
+        </div>
+      </div>
+
+      <div class="section-header mt-3">
+        <div>
+          <span class="eyebrow">Curated for you</span>
+          <h2>Featured Products</h2>
+          <p id="result-info" style="color: var(--color-muted); font-size:0.9rem; margin-top:4px;"></p>
+        </div>
+
+        <select id="sort-select" class="form-group" style="padding:10px 14px; border-radius:999px; border:1.5px solid var(--color-border); background:#fff;">
+          <option value="">Sort: Newest</option>
+          <option value="price_asc">Price: Low to High</option>
+          <option value="price_desc">Price: High to Low</option>
+          <option value="rating">Highest Rated</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
